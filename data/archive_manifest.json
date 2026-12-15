@@ -1,0 +1,25 @@
+{
+  "REACH_BRAZIL_V04_8_RESULTS.zip": {
+    "sha256": "897325db4a9080f7004fa81141ad4f372b6b5f132112ffe0d9a01732cfcb1a8e",
+    "size": 131139152,
+    "parts": [
+      "REACH_BRAZIL_V04_8_RESULTS.zip.part01",
+      "REACH_BRAZIL_V04_8_RESULTS.zip.part02",
+      "REACH_BRAZIL_V04_8_RESULTS.zip.part03",
+      "REACH_BRAZIL_V04_8_RESULTS.zip.part04",
+      "REACH_BRAZIL_V04_8_RESULTS.zip.part05",
+      "REACH_BRAZIL_V04_8_RESULTS.zip.part06",
+      "REACH_BRAZIL_V04_8_RESULTS.zip.part07"
+    ]
+  },
+  "REACH_Brazil_INMET_Heatwave_Data_V03.zip": {
+    "sha256": "dd67ffd1699a685e9f22469ab9f7bb4dab9865c0050f6a36a25a7cf7b089b832",
+    "size": 67874701,
+    "parts": [
+      "REACH_Brazil_INMET_Heatwave_Data_V03.zip.part01",
+      "REACH_Brazil_INMET_Heatwave_Data_V03.zip.part02",
+      "REACH_Brazil_INMET_Heatwave_Data_V03.zip.part03",
+      "REACH_Brazil_INMET_Heatwave_Data_V03.zip.part04"
+    ]
+  }
+}
