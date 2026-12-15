@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: reach-brazil-climate
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python cloud_start.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: DASHBOARD_USER
+        value: reach
+      - key: DASHBOARD_PASSWORD
+        sync: false
+      - key: PYTHON_VERSION
+        value: 3.12.8

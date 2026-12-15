@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+data/REACH_BRAZIL_V04_8_RESULTS.zip
+data/REACH_Brazil_INMET_Heatwave_Data_V03.zip
+data/*.tmp
