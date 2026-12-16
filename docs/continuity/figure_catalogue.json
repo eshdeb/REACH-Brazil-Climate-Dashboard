@@ -1,0 +1,170 @@
+[
+  [
+    "Recife_ssp245_continuous.png",
+    "Recife",
+    "ssp245",
+    "Daily continuous GCM series",
+    "Daily precipitation and maximum/minimum temperature from individual GCMs (1981\u20132100) against CHIRPS/ERA5-Land (black, 1981\u20132025); 2015 source boundary. Overlap does not imply day-by-day forecast skill."
+  ],
+  [
+    "Recife_ssp245_anchored.png",
+    "Recife",
+    "ssp245",
+    "Daily observation-anchored series",
+    "Historical reference through 2025; projected GCM weather from 2026. Dashed line marks the join. Core data are preserved without smoothing."
+  ],
+  [
+    "Recife_ssp245_annual.png",
+    "Recife",
+    "ssp245",
+    "Annual climate evolution",
+    "Annual precipitation sums and annual means of daily maximum and minimum temperature; individual GCMs and historical reference."
+  ],
+  [
+    "Recife_ssp245_monthly.png",
+    "Recife",
+    "ssp245",
+    "Historical monthly climatology",
+    "Monthly mean daily rainfall and temperature, 1981\u20132014. Seasonal similarity does not validate daily extremes."
+  ],
+  [
+    "Recife_ssp245_individual.png",
+    "Recife",
+    "ssp245",
+    "Individual GCM diagnostics",
+    "Daily rainfall and mean temperature for individual GCMs, compared with the reference series in black."
+  ],
+  [
+    "Recife_ssp245_boundary.png",
+    "Recife",
+    "ssp245",
+    "Transition windows",
+    "Daily rainfall and maximum/minimum temperature around the 2015 and 2026 joins. Unusual daily differences warrant review, not automatic correction."
+  ],
+  [
+    "Recife_ssp585_continuous.png",
+    "Recife",
+    "ssp585",
+    "Daily continuous GCM series",
+    "Daily precipitation and maximum/minimum temperature from individual GCMs (1981\u20132100) against CHIRPS/ERA5-Land (black, 1981\u20132025); 2015 source boundary. Overlap does not imply day-by-day forecast skill."
+  ],
+  [
+    "Recife_ssp585_anchored.png",
+    "Recife",
+    "ssp585",
+    "Daily observation-anchored series",
+    "Historical reference through 2025; projected GCM weather from 2026. Dashed line marks the join. Core data are preserved without smoothing."
+  ],
+  [
+    "Recife_ssp585_annual.png",
+    "Recife",
+    "ssp585",
+    "Annual climate evolution",
+    "Annual precipitation sums and annual means of daily maximum and minimum temperature; individual GCMs and historical reference."
+  ],
+  [
+    "Recife_ssp585_monthly.png",
+    "Recife",
+    "ssp585",
+    "Historical monthly climatology",
+    "Monthly mean daily rainfall and temperature, 1981\u20132014. Seasonal similarity does not validate daily extremes."
+  ],
+  [
+    "Recife_ssp585_individual.png",
+    "Recife",
+    "ssp585",
+    "Individual GCM diagnostics",
+    "Daily rainfall and mean temperature for individual GCMs, compared with the reference series in black."
+  ],
+  [
+    "Recife_ssp585_boundary.png",
+    "Recife",
+    "ssp585",
+    "Transition windows",
+    "Daily rainfall and maximum/minimum temperature around the 2015 and 2026 joins. Unusual daily differences warrant review, not automatic correction."
+  ],
+  [
+    "Palmares_ssp245_continuous.png",
+    "Palmares",
+    "ssp245",
+    "Daily continuous GCM series",
+    "Daily precipitation and maximum/minimum temperature from individual GCMs (1981\u20132100) against CHIRPS/ERA5-Land (black, 1981\u20132025); 2015 source boundary. Overlap does not imply day-by-day forecast skill."
+  ],
+  [
+    "Palmares_ssp245_anchored.png",
+    "Palmares",
+    "ssp245",
+    "Daily observation-anchored series",
+    "Historical reference through 2025; projected GCM weather from 2026. Dashed line marks the join. Core data are preserved without smoothing."
+  ],
+  [
+    "Palmares_ssp245_annual.png",
+    "Palmares",
+    "ssp245",
+    "Annual climate evolution",
+    "Annual precipitation sums and annual means of daily maximum and minimum temperature; individual GCMs and historical reference."
+  ],
+  [
+    "Palmares_ssp245_monthly.png",
+    "Palmares",
+    "ssp245",
+    "Historical monthly climatology",
+    "Monthly mean daily rainfall and temperature, 1981\u20132014. Seasonal similarity does not validate daily extremes."
+  ],
+  [
+    "Palmares_ssp245_individual.png",
+    "Palmares",
+    "ssp245",
+    "Individual GCM diagnostics",
+    "Daily rainfall and mean temperature for individual GCMs, compared with the reference series in black."
+  ],
+  [
+    "Palmares_ssp245_boundary.png",
+    "Palmares",
+    "ssp245",
+    "Transition windows",
+    "Daily rainfall and maximum/minimum temperature around the 2015 and 2026 joins. Unusual daily differences warrant review, not automatic correction."
+  ],
+  [
+    "Palmares_ssp585_continuous.png",
+    "Palmares",
+    "ssp585",
+    "Daily continuous GCM series",
+    "Daily precipitation and maximum/minimum temperature from individual GCMs (1981\u20132100) against CHIRPS/ERA5-Land (black, 1981\u20132025); 2015 source boundary. Overlap does not imply day-by-day forecast skill."
+  ],
+  [
+    "Palmares_ssp585_anchored.png",
+    "Palmares",
+    "ssp585",
+    "Daily observation-anchored series",
+    "Historical reference through 2025; projected GCM weather from 2026. Dashed line marks the join. Core data are preserved without smoothing."
+  ],
+  [
+    "Palmares_ssp585_annual.png",
+    "Palmares",
+    "ssp585",
+    "Annual climate evolution",
+    "Annual precipitation sums and annual means of daily maximum and minimum temperature; individual GCMs and historical reference."
+  ],
+  [
+    "Palmares_ssp585_monthly.png",
+    "Palmares",
+    "ssp585",
+    "Historical monthly climatology",
+    "Monthly mean daily rainfall and temperature, 1981\u20132014. Seasonal similarity does not validate daily extremes."
+  ],
+  [
+    "Palmares_ssp585_individual.png",
+    "Palmares",
+    "ssp585",
+    "Individual GCM diagnostics",
+    "Daily rainfall and mean temperature for individual GCMs, compared with the reference series in black."
+  ],
+  [
+    "Palmares_ssp585_boundary.png",
+    "Palmares",
+    "ssp585",
+    "Transition windows",
+    "Daily rainfall and maximum/minimum temperature around the 2015 and 2026 joins. Unusual daily differences warrant review, not automatic correction."
+  ]
+]

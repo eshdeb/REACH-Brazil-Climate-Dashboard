@@ -1,0 +1,13 @@
+{
+  "trajectories": 42,
+  "daily_records": 1786032,
+  "flagged": 7,
+  "transition_checks": 160,
+  "calendar_all": true,
+  "missing_core": 0,
+  "negative_rain": 0,
+  "inverted_temperature": 0,
+  "anchored_historical_exact": 20,
+  "anchored_future_exact": 20,
+  "plots": 24
+}

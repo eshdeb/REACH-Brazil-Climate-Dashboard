@@ -1,0 +1,63 @@
+﻿category,term,definition,units,reach_use,source
+Hazards,Hazard,Physical event or condition with potential to cause harm.,varies,Distinguish from exposure and impact.,R1
+Hazards,Exposure,"People, facilities, roads or other assets present where hazards occur.",people/assets,Intersect dated hazard maps with assets.,R1
+Hazards,Vulnerability,Susceptibility to harm and limited capacity to cope.,varies,Requires asset- or population-specific evidence.,R1
+Hazards,Risk,"Potential adverse consequences from interactions of hazard, exposure and vulnerability.",varies,Not equivalent to hazard probability alone.,R1
+Hazards,Fluvial flooding,River flow overtops banks or inundates floodplain.,m; m²; m³/s,Needs discharge/inundation evidence.,R1
+Hazards,Pluvial flooding,Rainfall runoff accumulates when infiltration or drainage is insufficient.,m; m²,Requires surface/drainage modelling or observations.,R1
+Hazards,Coastal flooding,"Sea-level, tides, waves or storm surge inundate coastal land.",m; m²,Relevant to coastal Recife; not supplied by rainfall alone.,R1
+Hazards,Flash flooding,Rapid-onset inundation after intense rainfall or rapid release of water.,m; hours,Daily rainfall can miss subdaily peaks.,R1
+Hazards,Extreme rainfall,Rainfall unusually large for the location and period.,mm/day,"Rainfall proxy only, not verified flood.",R2
+Hazards,Drought,Sustained water deficit relative to expected conditions or needs.,index; days,Not implemented by a dry-day count alone.,R1
+Hazards,Heatwave (INMET),At least five successive days with daily Tmax at least 5°C above the period climatology.,days; °C,"REACH: daily mean Tmax baseline 1995–2014, cyclic 31-day smoothing, leap-day interpolation; retrospective flags.","R3, R15"
+Hazards,T90 heatwave,Episode defined using a local 90th-percentile temperature threshold and persistence.,days; °C,Archived comparative daytime/night-time flags use three days; distinguish baselines.,R15
+Hazards,Intensity / duration / frequency,"Magnitude of exposure, length of event, and number or rate of events.",variable; days; events/year,Keep distinct in response functions.,R2
+Hazards,Multi-hazard,Several hazards considered within one system or assessment.,flags; events,May be simultaneous or separate; no automatic interaction.,R1
+Hazards,Compound event,Combination of drivers or hazards contributing to risk.,varies,"Current joint_flag represents heat–rain co-exposure, not verified heat–flood.","R1, R2"
+Hazards,Sequential hazards,Distinct hazards occurring successively within a specified interval.,days,Default lag 7 days (configurable 0–30); not a recovery estimate.,R15
+Hazards,Cascading impacts,An initiating hazard triggers secondary failures and downstream disruption.,varies,Flood → power outage → cold-chain interruption; mechanism needs evidence.,"R1, R16"
+Hazards,Antecedent conditions,Prior weather or system state affecting response to a new event.,mm; days; fraction,"Previous 7-day rain is a wetness proxy, not measured soil moisture.",R15
+Climate data,CHIRPS,Climate Hazards Center infrared precipitation with station data; gridded rainfall reference.,mm/day,"Historical reference; verify v2/v3, end date and source segment.","R9, R14"
+Climate data,ERA5-Land,ECMWF land-surface reanalysis combining model physics and meteorological forcing.,°C; %; W/m²; m/s,"Reference meteorology, not facility observations.",R10
+Climate data,CMIP6,Coupled Model Intercomparison Project Phase 6: coordinated global climate model experiments.,—,Historical and scenario simulations.,R11
+Climate data,GCM,Global climate model; numerical representation of climate processes.,—,Retain each model’s daily chronology.,R11
+Climate data,NEX-GDDP-CMIP6,NASA daily downscaled CMIP6 climate projections.,daily grids,Source of scenario forcing; downscaling is not local validation.,R11
+Climate data,GEE,"Google Earth Engine, cloud geospatial processing platform.",—,Extraction and spatial aggregation; not GEV.,R15
+Climate data,SSP,Shared Socioeconomic Pathway; scenario framework for future socioeconomic conditions and forcing.,—,"Conditional futures, not probabilities.",R11
+Climate data,SSP2-4.5 / SSP5-8.5,Intermediate and very high forcing pathways; labels refer to approximate 2100 forcing levels.,W/m²,Analyse separately; no assigned scenario likelihood.,R11
+Climate data,Baseline / calibration / holdout,Reference climate period; period used to fit adjustment; period retained for diagnostics.,years,1995–2014 baseline; 1981–2000 calibration; 2001–2014 diagnostics.,R15
+Climate data,Reference / continuous GCM / anchored,Reference weather; model historical + scenario; reference joined to projection.,dates,"Reported 1981–2025 reference, 2015 GCM join, 2026 anchored join; verify rainfall source coverage.",R15
+Climate data,Bias adjustment / QDM,Statistical adjustment of distributions; quantile delta mapping aims to preserve modelled changes in quantiles.,variable,Does not guarantee good extremes or hazard timing.,R12
+Climate data,Ensemble / P10–P90,Set of model trajectories; percentiles summarise model spread.,variable,Not confidence intervals or physical daily sequences.,R15
+Climate data,Spatial resolution / aggregation,Grid size and method of combining grid values over an area.,m; degrees,Municipality means may hide local heat and rainfall peaks; check coastal coverage.,R15
+Climate data,Calendar / source segment,Sequence of dates and identity of contributing product or model.,day; ID,"Check leap days, continuity, source joins and interpolated dates.",R15
+Extremes,EVT,Extreme value theory: statistical methods for modelling distribution tails.,—,Estimate rare rainfall magnitudes with uncertainty.,R15
+Extremes,Block maxima (BM),"Largest event magnitude in each specified block, usually year.",mm,Fit annual maximum 1- or 5-day rainfall separately.,R15
+Extremes,GEV / Gumbel,Generalised extreme value distribution; Gumbel is its zero-shape special case.,mm,"Check tail fit, shape and extrapolation.",R15
+Extremes,POT / GPD,Peaks over threshold; generalised Pareto distribution for exceedance magnitudes.,mm,Decluster storms and assess threshold sensitivity.,R15
+Extremes,Declustering,Group related exceedances so selected peaks are approximately independent.,days,Storm separation is a modelling choice.,R15
+Extremes,Return period / AEP,"Under stationarity, T=1/p for annual exceedance probability p.",years; %,"10-year rainfall ≈ 10% annual probability, not a schedule or flood depth.",R15
+Extremes,Return level,Magnitude exceeded with specified annual probability under fitted assumptions.,mm,Rainfall return level is not an inundation map.,R15
+Extremes,Stationarity / nonstationarity,Distribution constant over time / changes with time or covariates.,—,Use defined windows; do not fit across an artificial source join.,R15
+Extremes,AICc / Q–Q / bootstrap,Small-sample adjusted fit criterion; quantile diagnostic; resampling for uncertainty.,varies,Compare AICc only on same sample; inspect tail and confidence limits.,R15
+Indices and units,ETCCDI,Expert Team on Climate Change Detection and Indices; standardised climate extremes measures.,varies,"REACH exploratory ETCCDI-style implementation, not certified indices.","R13, R15"
+Indices and units,RX1day / RX5day,Maximum 1-day / rolling 5-day precipitation within period.,mm,Distinguish from daily rolling values.,R13
+Indices and units,CDD / CWD,Longest run of dry (<1 mm) / wet (≥1 mm) days.,days,Not a direct drought or flood measure.,R13
+Indices and units,TX90p / TN90p,Percentage of days with Tmax / Tmin above calendar-day 90th percentile.,%,Percentile baseline must be documented.,R13
+Indices and units,TXx / TNn / DTR,Highest Tmax; lowest Tmin; mean daily Tmax minus Tmin.,°C,"Annual/monthly summaries, not daily inputs.",R13
+Indices and units,PRCPTOT / SDII,Wet-day rainfall total / rainfall per wet day.,mm; mm/wet day,Wet day ≥1 mm.,R13
+Indices and units,R10mm / R20mm / R50mm,"Number of days reaching 10, 20 or 50 mm rainfall.",days,R50mm is an additional threshold indicator.,"R13, R15"
+Indices and units,R95p / R99p,Total rainfall on days exceeding historical wet-day percentile.,mm,Check reference period and threshold.,R13
+Indices and units,Tmax / Tmin / Tmean,"Daily maximum, minimum and mean air temperature.",°C,"Tmean should follow documented aggregation, not assumed midpoint.",R15
+Indices and units,RH / solar / wind,"Relative humidity, surface radiation and wind speed.",%; W/m²; m/s,Verify radiation conversion and height before WBGT.,R15
+Indices and units,WBGT,"Wet-bulb globe temperature, a heat-stress index sensitive to meteorology and radiation.",°C,Estimated outdoor WBGT is not measured personal exposure.,"R4, R5"
+Indices and units,PET,Potential evapotranspiration: atmospheric evaporative demand under specified reference assumptions.,mm/day,Not supplied in documented release.,R15
+Health and QA,CHW / MCH,Community health worker / maternal and child health.,—,CHW-specific task and service data required.,R15
+Health and QA,Work capacity / productivity,Potential labour time or output available under specified conditions.,fraction; hours/day,Occupational loss is not automatically loss of MCH consultations.,"R4, R5"
+Health and QA,SDM / ABM / hybrid,System dynamics; agent-based modelling; linked modelling approaches.,—,Share dated hazards and explicit interface units.,R15
+Health and QA,Stock / flow / feedback / delay,Accumulated quantity; rate of change; causal loop; time between cause and response.,quantity; quantity/day; days,"Track backlog, damage, repair and resource constraints.",R15
+Health and QA,Resilience / adaptation,"Capacity to cope, recover and adapt; changes that reduce future harm.",varies,"Measure service continuity, unmet need and recovery separately.","R1, R8"
+Health and QA,MAE / RMSE / bias,"Mean absolute error, root mean square error, systematic error.",variable,Assess historical fit; errors do not measure impact validity.,R15
+Health and QA,NSE / KGE / correlation,Hydrological skill and association metrics.,dimensionless,Inspect component biases and extremes separately.,R15
+Health and QA,Calibration / validation / sensitivity,Estimate parameters; test against independent data; examine response to assumptions.,varies,Numerical QA does not validate health impacts.,R15
+Health and QA,Flag / event ID / missing,Binary condition; episode identifier; unavailable information.,0/1; ID; blank,Do not interpolate IDs or replace unknown flood exposure with zero.,R15
